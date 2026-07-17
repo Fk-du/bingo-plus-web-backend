@@ -1,0 +1,7 @@
+<Solution>
+    <Project Path="BingoPlus.Domain/BingoPlus.Domain.csproj" />
+    <Project Path="BingoPlus.Application/BingoPlus.Application.csproj" />
+    <Project Path="BingoPlus.Infrastructure/BingoPlus.Infrastructure.csproj" />
+    <Project Path="BingoPlus.WebApi/BingoPlus.WebApi.csproj" />
+
+</Solution>

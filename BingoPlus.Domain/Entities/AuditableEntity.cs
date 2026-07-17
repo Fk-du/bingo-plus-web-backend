@@ -1,0 +1,7 @@
+namespace BingoPlus.Domain.Entities;
+
+public abstract class AuditableEntity
+{
+    public DateTime CreatedOn { get; set; }
+    public DateTime? UpdatedOn { get; set; }
+}
