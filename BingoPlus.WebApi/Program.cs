@@ -1,6 +1,5 @@
 using Scalar.AspNetCore;
 using BingoPlus.Application;
-using BingoPlus.Application.Extensions;
 using BingoPlus.Infrastructure;
 using BingoPlus.WebApi.Exceptions;
 using BingoPlus.WebApi.Extensions;
@@ -10,6 +9,7 @@ using System.Text;
 
 var builder = WebApplication.CreateBuilder(args);
 
+builder.Services.AddControllers();
 builder.Services.AddOpenApi();
 
 builder.Services.AddCors(options =>
@@ -52,7 +52,7 @@ builder.Services.AddExceptionHandler<CustomExceptionHandler>()
 
 var app = builder.Build();
 
-app.MapApiEndpoints();
+app.MapControllers();
 
 if (app.Environment.IsDevelopment())
 {
